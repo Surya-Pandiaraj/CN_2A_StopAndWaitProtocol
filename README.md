@@ -1,1 +1,5 @@
-# CN_2A_StopAndWaitProtocol
+### NAME: SURYA P <br>
+### REG NO: 212224230280
+
+# EX. No. 2a : STOP AND WAIT PROTOCOL 
+
